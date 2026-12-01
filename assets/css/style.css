@@ -1,0 +1,156 @@
+:root {
+    /* Background Colors */
+    --bg-primary: #08080C;
+    --bg-secondary: #101016;
+    --bg-card: #16161E;
+
+    /* Text Colors */
+    --text-primary: #F5F5F7;
+    --text-secondary: #A1A1AA;
+    --text-muted: #71717A;
+
+    /* Accent Colors */
+    --accent: #8B5CF6;
+    --accent-light: #A78BFA;
+    --accent-dark: #6D28D9;
+
+    /* Borders */
+    --border-color: #27272A;
+
+    /* Typography */
+
+    
+    --font-heading: 'Audiowide', sans-serif;
+  --font-body: 'Exo 2', sans-serif;
+
+
+    /* Layout */
+    --sidebar-width: 240px;
+    --player-height: 88px;
+
+    /* Border Radius */
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 18px;
+    --radius-xl: 24px;
+
+    /* Transitions */
+    --transition-fast: 180ms ease;
+    --transition-normal: 250ms ease;
+    --transition-smooth: 300ms ease;
+}
+/* GLOBAL CSS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    display: flex;
+    background: linear-gradient(180deg,var(--bg-primary),var(--bg-secondary));
+    color: var(--text-primary);
+    font-family: var(--font-body);
+}
+
+/* SIDEBAR START  */
+.sidebar{
+    width: 50px;
+    height: 100vh;
+    padding: 10px;
+    background: transparent;
+    border-right: 1px solid var(--border-color);
+}
+.sidebar:hover{
+    width: 200px;
+}
+
+.sidebar-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.sidebar-links a {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 10px 12px;
+    text-decoration: none;
+    color: #A1A1AA;
+    font-size: 14px;
+    border-radius: 8px;
+}
+
+.sidebar-links a:hover {
+    background: #16161E;
+    color: #F5F5F7;
+}
+
+.sidebar-links i {
+    width: 20px;
+    font-size: 17px;
+    text-align: center;
+}
+
+.sidebar span{
+    display: none;
+}
+
+.sidebar span:hover{
+    display: inline;
+}
+/* SIDEBAR END */
+
+/* MAIN BODY START  */
+.main{
+    display: flex;
+    width: 100%;
+    height: 120px;
+    border-bottom: 1px solid var(--accent-dark);
+}
+.main img{
+    position:relative;
+    width: 180px;
+    height: 130px;
+}
+.main .input{
+    position: absolute;
+    right: 190px;
+    width: 300px;
+    height: 50px;
+    align-self: center;
+    border-radius: 8px ;
+    border:1px solid var(--text-primary);
+    background-color:transparent;
+    color: var(--text-muted);
+    font-size:20px;
+    font-family: var(--font-body);
+}
+.main .input::placeholder{
+    color:var(--text-muted);
+    font-size:18px;
+    font-family: var(--font-body);
+    font-weight: 600;
+}
+.main .button{
+    position:absolute;
+    cursor: pointer;
+    letter-spacing: 2px;
+    right: 80px;
+    width: 100px;
+    height: 50px;
+    align-self: center;
+    border-radius: 15px ;
+    border:1px solid var(--accent-light);
+    outline: none;
+    background:linear-gradient(45deg,var(--accent));
+    color: var(--text-primary);
+    font-size: 16px;
+    font-weight: 600;
+    font-family: var(--font-heading);
+    transition: 2s ease;
+}
+.main .button:hover{
+    background: linear-gradient(45deg,var(--accent),var(--accent-dark));
+}
