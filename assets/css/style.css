@@ -62,7 +62,8 @@ body {
     border-right: 1px solid var(--border-color);
 }
 .sidebar:hover{
-    width: 200px;
+    width: 150px;
+    transition:var(--transition-fast);
 }
 
 .sidebar-links {
@@ -76,6 +77,7 @@ body {
     align-items: center;
     gap: 14px;
     padding: 10px 12px;
+    margin: 0 0px;
     text-decoration: none;
     color: #A1A1AA;
     font-size: 14px;
@@ -85,6 +87,7 @@ body {
 .sidebar-links a:hover {
     background: #16161E;
     color: #F5F5F7;
+    width: 100%;
 }
 
 .sidebar-links i {
@@ -93,12 +96,8 @@ body {
     text-align: center;
 }
 
-.sidebar span{
+.sidebar-links span{
     display: none;
-}
-
-.sidebar span:hover{
-    display: inline;
 }
 /* SIDEBAR END */
 
